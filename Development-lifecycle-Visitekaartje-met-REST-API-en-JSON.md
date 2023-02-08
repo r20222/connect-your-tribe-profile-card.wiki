@@ -19,4 +19,9 @@ Bij het bouwen en het zien van mijn code die ik geschreven had in mijn eerste we
 Ik snap niet wat deze code betekent, maar het werkte daarna wel :) 
 
 ## Integreren
+
+Het integreren ging best makkelijk, ik heb mij ingelogd op cyclic.sh en heb dat gedaan met mijn github account. Daarna heb ik gewoon de stappen uit de opdracht opgevolgd. Nu staat mijn visitekaartje online op:
+
+[Mijn visitekaartje](https://encouraging-sombrero-bass.cyclic.app/)
+
 ## Testen
