@@ -25,3 +25,5 @@ Het integreren ging best makkelijk, ik heb mij ingelogd op cyclic.sh en heb dat 
 [Mijn visitekaartje](https://encouraging-sombrero-bass.cyclic.app/)
 
 ## Testen
+
+Na het testen van de live link zag ik dat alles het deed zoals ik dat wilde, dus ik vind de opdracht geslaagd. 😄 
