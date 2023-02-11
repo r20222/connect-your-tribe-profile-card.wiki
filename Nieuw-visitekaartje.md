@@ -19,5 +19,19 @@ Bij het bedenken van ideëen heb ik eerst een aantal schetsen gemaakt, deze sche
 Het gaat een hele uitdaging worden om dit uit te werken in code.
 
 ## Bouwen
+
+### position: relative; z-index
+Ik had bij het bouwen van mijn designs al snel problemen. Gelukkig kon ik chatgpt vragen of die wist hoe ik het kon oplossen. Ik had namelijk een object dat ik maar niet achter een ander object verscholen kreeg met de z-index. Dit bleek te komen omdat ik het geen position: relative had gegeven. Nadat ik dit aan beide objecten had gegeven deed de z-index het wel:)
+
+### remove()
+
+Ik wilde graag met JS maken dat als je op de Ja knop drukte dat de Nee knop verdween. Dit is gelukt met de hulp van chatgpt. Bekijk de volgende code:
+
+```JS
+buttonNo.remove();
+```
+
+deze code had ik toegevoegd binnen de functie die in gang werd gezet als je op ja klikt.
+
 ## Integreren
 ## Testen
