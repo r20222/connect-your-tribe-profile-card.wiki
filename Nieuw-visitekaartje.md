@@ -1,0 +1,23 @@
+## Analyseren
+
+Het visitekaartje wat ik in de eerste week heb gemaakt is leuk maar ik wil graag iets compleet anders gaan maken dit keer. Ik had er woensdag alleen niet genoeg tijd voor om een hele nieuwe te ontwerpen en bouwen dus heb er toen voor gekozen om mijn oude een beetje te verbeteren en met Node.js en Json op cyclic.sh te zetten. Nu heb ik wat meer tijd en heb ook heel veel zin om met Figma te gaan oefenen, ook had ik als feedback bij mijn assessment om meer te oefenen en leren over design, dus daar leek dit mij een goede gelegenheid voor.
+
+## Ontwerpen
+
+Bij het bedenken van ideëen heb ik eerst een aantal schetsen gemaakt, deze schetsen ben ik gaan uitwerken in Figma. Door dit te gaan uitwerken heb ik kunnen oefenen met shortcuts zoals ctr D (dupliceren). Ook heb ik gevonden hoe ik vormen kan samenvoegen tot een geheel. Ik ben erachter gekomen dat je foto's via [adobe](https://www.adobe.com/express/feature/image/convert/svg) gemakkelijk to een SVG kan converteren. Dit vond ik een leuk idee om te doen met een aantal foto's. Ook heb ik foto's gebruikt van the Hubble telescoop op de [Nasa](https://www.nasa.gov/mission_pages/hubble/multimedia/index.html) website. Ik vond het leuk en uitdagend om mijn ontwerpen uit te werken in figma. Bekijk hieronder mijn screenshots van wat ik heb gemaakt. Het is gelijk een soort van wireflow:
+
+![image](https://user-images.githubusercontent.com/101579892/218269205-f184a330-665e-4079-b074-95cd225f8dc2.png)
+
+![image](https://user-images.githubusercontent.com/101579892/218269224-eea9fd4b-883e-41ed-a8ef-12f5afc64eee.png)
+
+![image](https://user-images.githubusercontent.com/101579892/218269255-22adc40f-ca29-4ec2-bfc1-460c2e706980.png)
+
+![image](https://user-images.githubusercontent.com/101579892/218269317-2048edf0-7d3c-47ba-889e-c9a1346c68a4.png)
+
+![image](https://user-images.githubusercontent.com/101579892/218269347-331b4790-adfa-4246-9d35-86243fa478ca.png)
+
+Het gaat een hele uitdaging worden om dit uit te werken in code.
+
+## Bouwen
+## Integreren
+## Testen
