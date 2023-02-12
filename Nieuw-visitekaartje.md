@@ -33,5 +33,10 @@ buttonNo.remove();
 
 deze code had ik toegevoegd binnen de functie die in gang werd gezet als je op ja klikt.
 
+
+### Z-index voor SVG's
+
+De z-index werkte niet om een paar paths binnen de svg boven anderen te laten komen. Ik vroeg het aan chatgpt en die verteld emij dat het aan de volgorde in de markup ligt. Dus ik heb in de HTML de volgorde aangepast en dit werkte :)
+
 ## Integreren
 ## Testen
