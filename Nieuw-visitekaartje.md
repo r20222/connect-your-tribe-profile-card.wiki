@@ -16,6 +16,9 @@ Bij het bedenken van ideëen heb ik eerst een aantal schetsen gemaakt, deze sche
 
 ![image](https://user-images.githubusercontent.com/101579892/218269347-331b4790-adfa-4246-9d35-86243fa478ca.png)
 
+![image](https://user-images.githubusercontent.com/101579892/218494391-c9054b03-1a3c-45d5-8311-8b15ea9d4dc4.png)
+
+
 Het gaat een hele uitdaging worden om dit uit te werken in code.
 
 ## Bouwen
