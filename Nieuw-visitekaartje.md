@@ -41,5 +41,14 @@ deze code had ik toegevoegd binnen de functie die in gang werd gezet als je op j
 
 De z-index werkte niet om een paar paths binnen de svg boven anderen te laten komen. Ik vroeg het aan chatgpt en die verteld emij dat het aan de volgorde in de markup ligt. Dus ik heb in de HTML de volgorde aangepast en dit werkte :)
 
+### Social media iconen op Mars
+
+Het is mij niet gelukt om de social media iconen met links naar mijn socialmedia toe te voegen. Ik kreeg problemen met mijn animaties van in en uit zoomen. Ik had bedacht om de text van de andere planeten en ook de iconen altijd precies in het midden te laten weergeven door lagen met div's toe te voegen en flexbox te gebruiken, maar helaas is dat nog niet gelukt.
+
 ## Integreren
+
+Omdat ik al een visitekaartje met node.js had gemaakt, had ik bedacht om mijn nieuwe visitekaartje eerst zonder node.js te maken in een heel nieuw bestand. Dit deed ik ook voor het geval ik er niet tevreden genoeg mee zou zijn, dat ik het niet persé online zou hoeven te zetten. Maar ik ben op dit moment tevreden met wat ik heb gemaakt en heb de code in Node.js overgezet, en mijn andere visitekaartje heb ik in de comments gezet. Omdat het al geïntergreerd was met cyclic.sh werd het online automatisch aangepast toen het op github stond. 
+
 ## Testen
+
+Bij het testen zag ik een aantal verbeterpunten. Bijvoorbeeld als je op de mobiele versie bent dat als je klikt op een planeet dat die eventjes een soort blauwe active kleur krijgt. Dat moet eigenlijk weggehaald worden, maar ik weet niet hoe. Ook denk ik dat de SVG's een beetje groot zijn waardoor de animatie op mijn telefoon vaak hapert. Dat zou ik graag beter hebben. En verder vind ik de tekst niet altijd netjes in binnen de planeet, en is de praatballon soms niet netjes. Dit zijn allemaal verbeterpunten waar ik nu niet aan ga werken omdat ik verder ga met de squadpage. Maar als ik ermee verder ga zou ik ook een accessibility test moeten doen.
