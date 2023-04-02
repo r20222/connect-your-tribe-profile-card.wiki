@@ -52,3 +52,9 @@ Omdat ik al een visitekaartje met node.js had gemaakt, had ik bedacht om mijn ni
 ## Testen
 
 Bij het testen zag ik een aantal verbeterpunten. Bijvoorbeeld als je op de mobiele versie bent dat als je klikt op een planeet dat die eventjes een soort blauwe active kleur krijgt. Dat moet eigenlijk weggehaald worden, maar ik weet niet hoe. Ook denk ik dat de SVG's een beetje groot zijn waardoor de animatie op mijn telefoon vaak hapert. Dat zou ik graag beter hebben. En verder vind ik de tekst niet altijd netjes in binnen de planeet, en is de praatballon soms niet netjes. Dit zijn allemaal verbeterpunten waar ik nu niet aan ga werken omdat ik verder ga met de squadpage. Maar als ik ermee verder ga zou ik ook een accessibility test moeten doen.
+
+### Lighthouse test
+
+Ik heb nog geen handmatige accessibility test gedaan voor mijn visitekaart, maar ik heb wel al een lighthouse test gedaan en die kreeg een 100% score:
+
+![image](https://user-images.githubusercontent.com/101579892/229353615-b0e1cc95-5dba-4d02-91fa-58e734ecc3ac.png)
